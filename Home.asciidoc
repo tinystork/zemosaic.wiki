@@ -29,8 +29,13 @@
                               ....:::::^...:.  .
                                    ....::. .
 
-WELCOME !
-Here are the docs about this project
+English
+
+ZeMosaic was born from the necessity of efficiently managing and assembling tens of thousands of astrophotography images captured by Seestar telescopes. This software addresses the challenges faced by a Discord-based community of astrophotographers, simplifying complex mosaicking tasks. ZeMosaic streamlines the creation of large-scale image stacks, improving both the workflow and the quality of resulting astronomical mosaics. It incorporates advanced hierarchical processing and intuitive GUI elements to facilitate handling large image datasets.
+
+Français
+
+ZeMosaic est né du besoin de gérer efficacement et d'assembler des dizaines de milliers d'images astrophotographiques capturées avec des télescopes Seestar. Ce logiciel répond aux défis rencontrés par une communauté d’astrophotographes regroupée sur Discord, simplifiant les tâches complexes liées à la création de mosaïques. ZeMosaic optimise la réalisation d’empilements d’images à grande échelle, améliorant à la fois le flux de travail et la qualité des mosaïques astronomiques résultantes. Il intègre un traitement hiérarchique avancé et des éléments graphiques intuitifs pour faciliter la gestion de grands ensembles d'images.
                                                                                  
                                                                                  
                                                                                  
