@@ -1,7 +1,9 @@
 
 🚀 ZeMosaic – Guide de Démarrage Rapide
 Bienvenue dans ZeMosaic ! Ce guide vous aide à lancer votre première mosaïque en quelques étapes simples.
-![image](https://github.com/user-attachments/assets/0cd76e3f-f212-45ef-a77d-a3995d496243)
+
+![image](https://github.com/user-attachments/assets/9cf03743-40f4-4f77-b5fe-8bc3566d7928)
+
 
 🌐 Langue (Language)
 Sélectionnez votre langue préférée via le menu déroulant en haut à gauche de l'application.
@@ -16,7 +18,7 @@ Cliquez sur "Parcourir..." et sélectionnez le dossier principal contenant vos i
 Dossier de Sortie
 Cliquez sur "Parcourir Dossier Sortie" et choisissez un dossier où seront sauvegardés la mosaïque finale et les fichiers temporaires.
 
-![image](https://github.com/user-attachments/assets/e7fad160-f9bc-4b3f-9663-2d3ce17a53e1)
+![image](https://github.com/user-attachments/assets/709e0ca7-1dfa-4d6d-bbc6-181872f0a875)
 
 
 🔭 Configuration ASTAP
@@ -27,8 +29,6 @@ Cliquez sur "Parcourir & Sauver", puis localisez le fichier astap.exe (ou l’é
 Dossier Données ASTAP (G17/H17)
 Cliquez sur "Parcourir & Sauver Données" et sélectionnez le dossier contenant les bases de données d'étoiles (ex : G17, H17).
 ➜ Ce chemin est également mémorisé.
-
-![image](https://github.com/user-attachments/assets/a70c5477-8145-47fe-9b70-d9def7a3eda6)
 
 
 🧠 Ces deux chemins sont indispensables pour que la résolution astrométrique fonctionne.
@@ -44,15 +44,21 @@ Sensibilité : 100
 
 Seuil Clustering : 0.5
 
+![image](https://github.com/user-attachments/assets/ee0537f6-1159-4ac1-b757-2dec7a3409f1)
+
+
 🧱 Options d’Empilement (Master Tuiles)
 
-![image](https://github.com/user-attachments/assets/d549262f-a192-4359-8beb-c7ed149ea2a1)
+![image](https://github.com/user-attachments/assets/6f2a9e54-30ac-4559-97ef-56979ab4eb3b)
 
 
 ⚙️ Options de Performance
 Threads de Traitement :
 Laissez à 0 pour une détection automatique du nombre optimal.
 (Vous pouvez le fixer manuellement si vous savez ce que vous faites.)
+
+![image](https://github.com/user-attachments/assets/9f365918-f136-491e-92e3-dc83b304cea3)
+
 
 🧬 Options d’Assemblage Final
 Méthode d'Assemblage :
@@ -61,7 +67,7 @@ Reproject & Coadd → Haute mémoire, meilleure qualité
 
 Incrémental → Moins gourmand en RAM pour grands jeux d'images
 
-![image](https://github.com/user-attachments/assets/ffe55429-21ea-43ea-b445-6be98027fa58)
+![image](https://github.com/user-attachments/assets/f41a7a1b-f811-4d8e-931f-6e7ca4a2f690)
 
 
 ▶️ Lancer le Traitement
