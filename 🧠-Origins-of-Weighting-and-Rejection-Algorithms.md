@@ -1,5 +1,8 @@
 🧠 Origins of Weighting and Rejection Algorithms
 
+![image](https://github.com/user-attachments/assets/ab80a527-2459-4e0b-a2d1-ae68a26c0df1)
+
+
 The noise variance weighting (1/σ²) and Kappa-Sigma rejection algorithms implemented in ZeMosaic are directly inspired by the work of Juan Conejero, lead developer of PixInsight and founder of Pleiades Astrophoto.
 
 🔬 Main Inspirations:
