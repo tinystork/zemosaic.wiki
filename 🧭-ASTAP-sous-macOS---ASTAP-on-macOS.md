@@ -1,5 +1,7 @@
 🧭 ASTAP sous macOS / ASTAP on macOS
+
 🇫🇷 Pour les utilisateurs macOS :
+
 ZeMosaic nécessite le chemin vers l’exécutable réel d’ASTAP, et non le fichier .app.
 
 Voici comment faire :
