@@ -44,7 +44,7 @@
 <p data-start="1018" data-end="1115">⚠️ Use the <strong data-start="1029" data-end="1049">standard version</strong>, not the CCD or FITS-native variants unless you know exactly why.</p>
 </blockquote>
 <hr data-start="1117" data-end="1120">
-<h2 data-start="1122" data-end="1164">📚 Installing Star Catalogs (G17 / H17)</h2>
+<h2 data-start="1122" data-end="1164">📚 Installing Star Catalogs (D50 / H18)</h2>
 <p data-start="1166" data-end="1221">To work correctly, ASTAP needs <strong data-start="1197" data-end="1220">star database files</strong>:</p>
 <ul data-start="1223" data-end="1364">
 <li data-start="1223" data-end="1286">
