@@ -56,7 +56,7 @@
 <h3 data-start="1803" data-end="1826">📦 Téléchargement :</h3>
 <ul data-start="1828" data-end="1918">
 <li data-start="1828" data-end="1918">
-<p data-start="1830" data-end="1918">Depuis le site officiel : <a data-start="1856" data-end="1918" class="cursor-pointer" rel="noopener" target="_new">Catalogue G17/H17</a></p>
+<p data-start="1830" data-end="1918">Depuis le site officiel : <a data-start="1856" data-end="1918" class="cursor-pointer" rel="noopener" target="_new">Catalogue D50/H18</a></p>
 </li>
 </ul>
 <blockquote data-start="1920" data-end="2065">
@@ -72,7 +72,7 @@
 </li>
 <li data-start="2273" data-end="2416">
 <p data-start="2276" data-end="2416"><strong data-start="2276" data-end="2304">Dossier de données ASTAP</strong><br data-start="2304" data-end="2307">
-➜ Cliquez sur <strong data-start="2324" data-end="2356">"Parcourir &amp; Sauver Données"</strong> et pointez vers le dossier contenant <code data-start="2394" data-end="2401">*.cat</code> (G17, H17...).</p>
+➜ Cliquez sur <strong data-start="2324" data-end="2356">"Parcourir &amp; Sauver Données"</strong> et pointez vers le dossier contenant <code data-start="2394" data-end="2401">*.cat</code> (D50, H18...).</p>
 </li>
 </ol>
 <hr data-start="2418" data-end="2421">
@@ -110,7 +110,7 @@ il <strong data-start="2987" data-end="3006">ne contient pas</strong> de moteur 
 Élément | Requis ? | Remarques
 -- | -- | --
 ASTAP (exécutable) | ✅ Oui | Nécessaire pour aligner les images
-Catalogue G17 ou H17 | ✅ Oui | Nécessaire pour résoudre l’astrométrie
+Catalogue D50 ou H18 | ✅ Oui | Nécessaire pour résoudre l’astrométrie
 Configuration dans ZeMosaic | ✅ Oui | À renseigner une fois pour toutes via GUI
 
 <div class="sticky end-(--thread-content-margin) h-0 self-end select-none"><div class="absolute end-0 flex items-end"><span class="" data-state="closed"><button class="bg-token-bg-primary hover:bg-token-bg-tertiary text-token-text-secondary my-1 rounded-sm p-1 transition-opacity group-[:not(:hover):not(:focus-within)]:pointer-events-none group-[:not(:hover):not(:focus-within)]:opacity-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span></div></div></div></div>
