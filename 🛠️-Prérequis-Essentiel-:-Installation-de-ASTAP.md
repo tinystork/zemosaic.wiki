@@ -43,14 +43,14 @@
 <p data-start="1369" data-end="1482">⚠️ <strong data-start="1372" data-end="1402">Prenez la version standard</strong>, <em data-start="1404" data-end="1442">et non la version native FITS ou CCD</em>, sauf si vous savez ce que vous faites.</p>
 </blockquote>
 <hr data-start="1484" data-end="1487">
-<h2 data-start="1489" data-end="1548">📚 Installer les Bases de Données Stellaires (G17 / H17)</h2>
+<h2 data-start="1489" data-end="1548">📚 Installer les Bases de Données Stellaires (D50 / H18)</h2>
 <p data-start="1550" data-end="1634">Pour que ASTAP puisse résoudre les images, il a besoin de <strong data-start="1608" data-end="1632">catalogues d’étoiles</strong> :</p>
 <ul data-start="1636" data-end="1801">
 <li data-start="1636" data-end="1727">
-<p data-start="1638" data-end="1727"><strong data-start="1638" data-end="1645">G17</strong> : Pour les capteurs de type CMOS (ex: Seestar S50) et les images très compressées</p>
+<p data-start="1638" data-end="1727"><strong data-start="1638" data-end="1645">D50</strong> : Pour les capteurs de type CMOS (ex: Seestar S50) et les images très compressées</p>
 </li>
 <li data-start="1728" data-end="1801">
-<p data-start="1730" data-end="1801"><strong data-start="1730" data-end="1737">H17</strong> : Plus complet, utile pour de grandes focales ou ciels profonds</p>
+<p data-start="1730" data-end="1801"><strong data-start="1730" data-end="1737">H18</strong> : Plus complet, utile pour de grandes focales ou ciels profonds</p>
 </li>
 </ul>
 <h3 data-start="1803" data-end="1826">📦 Téléchargement :</h3>
