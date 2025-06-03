@@ -11,9 +11,11 @@ Téléchargez ASTAP depuis : https://www.hnsky.org/astap.htm
 Une fois installé, indiquez ce chemin comme exécutable ASTAP dans ZeMosaic :
 
 /Applications/astap.app/Contents/MacOS/astap
+
 Pour le répertoire de données ASTAP, utilisez :
 
 ~/Library/Application Support/ASTAP
+
 Cela devrait permettre à ZeMosaic d’utiliser ASTAP pour résoudre les WCS.
 
 ℹ️ Note : Je ne dispose pas de machine macOS pour tester ce fonctionnement. Vos retours sont donc les bienvenus pour améliorer la compatibilité !
