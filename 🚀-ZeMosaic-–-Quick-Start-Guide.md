@@ -23,7 +23,7 @@ Designed by <strong>Tinystork</strong> (Lord of the Butter Knives) with his fait
 <p><strong>Set ASTAP paths</strong></p>
 <ul>
 <li>
-<p>Point to your ASTAP executable and data directory (G17/H17).</p>
+<p>Point to your ASTAP executable and data directory (D80/D50/D20).</p>
 </li>
 </ul>
 </li>
