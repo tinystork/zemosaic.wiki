@@ -1,89 +1,106 @@
+<h1>🪐 ZeMosaic GUI — Constructeur de Mosaïques Hiérarchique (Guide Utilisateur)</h1>
+<blockquote>
+<p><strong>Version 3.2.5 — “diaphanum”</strong></p>
+<p>Un outil modulaire et accéléré par GPU pour construire des mosaïques astronomiques à partir d’images FITS.<br>
+ZeMosaic gère automatiquement la résolution astrométrique (WCS), le regroupement des panneaux (clustering), l’empilement (stacking), la normalisation photométrique et la renormalisation basée sur la <em>coverage map</em>.</p>
+<p>Créé par <strong>Tinystork</strong>, seigneur des couteaux à beurre, avec l’aide de <strong>J.A.R.V.I.S.</strong>, Grand Maître du ciselage de code 🧠🔧.</p>
+</blockquote>
+<hr>
+<h2>🚀 Démarrage rapide — Votre première mosaïque en 5 étapes</h2>
+<ol>
+<li>
+<p><strong>Sélectionnez vos dossiers d’entrée et de sortie</strong></p>
+<ul>
+<li>
+<p><strong>Entrée</strong> : dossier contenant vos images brutes FITS (ex. Seestar S50).</p>
+</li>
+<li>
+<p><strong>Sortie</strong> : dossier où seront enregistrées les tuiles maîtresses et la mosaïque finale.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Configurez ASTAP</strong></p>
+<ul>
+<li>
+<p>Indiquez le chemin de l’exécutable <code inline="">astap.exe</code>.</p>
+</li>
+<li>
+<p>Indiquez le dossier de données (catalogues G17/H17).</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Ajustez les paramètres de mosaïque</strong> <em>(ou laissez les valeurs par défaut)</em> :</p>
+<ul>
+<li>
+<p>Rayon de recherche : <code inline="">3°</code></p>
+</li>
+<li>
+<p>Downsample : <code inline="">2</code></p>
+</li>
+<li>
+<p>Sensibilité : <code inline="">100</code></p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Cliquez sur 🟦 <em>Open Filter</em></strong> <em>(optionnel)</em> pour visualiser et regrouper les images par position céleste.</p>
+</li>
+<li>
+<p><strong>Cliquez sur ▶️ <em>Start Hierarchical Mosaic</em></strong></p>
+<ul>
+<li>
+<p>ZeMosaic s’occupe du reste : résolution WCS, regroupement, empilement, normalisation et assemblage final.</p>
+</li>
+<li>
+<p>Vous pouvez suivre la progression en temps réel dans la section <em>Logs</em>.</p>
+</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2>⚙️ Vue d’ensemble de la fenêtre principale</h2>
+<p><img src="https://chatgpt.com/g/g-p-685e696214fc8191b5c9e96fbfccbddb-zemosaic/c/b4f4ba8f-63d1-47dd-ad9f-706c1486ed9d.png" alt="Fenêtre principale"></p>
+<p>La fenêtre principale regroupe toutes les options nécessaires à la création d’une mosaïque.</p>
+<h3>🗂 Dossiers</h3>
+<ul>
+<li>
+<p><strong>Input Folder (Raws)</strong> : dossier des fichiers FITS à traiter.</p>
+</li>
+<li>
+<p><strong>Output Folder</strong> : dossier où seront enregistrés les résultats.</p>
+</li>
+<li>
+<p><strong>Save Final Mosaic as 16-bit</strong> : utile pour la compatibilité avec PixInsight, Photoshop, etc.</p>
+</li>
+</ul>
+<h3>🔧 Configuration ASTAP</h3>
+<ul>
+<li>
+<p><strong>Executable Path</strong> : chemin complet vers <code inline="">astap.exe</code>.</p>
+</li>
+<li>
+<p><strong>Data Directory (G17/H17)</strong> : dossier contenant les catalogues de référence pour le <em>plate solving</em>.</p>
+</li>
+</ul>
+<h3>🧮 Paramètres Mosaïque &amp; ASTAP</h3>
 
-🚀 ZeMosaic – Guide de Démarrage Rapide
-Bienvenue dans ZeMosaic ! Ce guide vous aide à lancer votre première mosaïque en quelques étapes simples.
-
-![image](https://github.com/user-attachments/assets/9cf03743-40f4-4f77-b5fe-8bc3566d7928)
-
-
-🌐 Langue (Language)
-Sélectionnez votre langue préférée via le menu déroulant en haut à gauche de l'application.
-
-![image](https://github.com/user-attachments/assets/4636b562-8363-4b07-ad54-5c1bb94b7cf0)
+Paramètre | Description
+-- | --
+Search Radius (deg) | Rayon de recherche du solveur autour de la position approximative
+Downsample (-z) | 0 = auto, 1 = binning 2×2, 2 = binning 4×4
+Sensitivity (-sens) | Plus la valeur est haute, plus la détection est sensible
+Panel Clustering Threshold (deg) | Distance angulaire maximale entre panneaux d’un même groupe
+Target stacks | Nombre cible de groupes (0 = automatique)
+Split by orientation (deg) | Sépare les groupes selon la rotation de la caméra
 
 
-📁 Dossiers (Folders)
-Dossier d'Entrée (Brutes)
-Cliquez sur "Parcourir..." et sélectionnez le dossier principal contenant vos images FITS brutes. Les sous-dossiers sont pris en charge.
-
-Dossier de Sortie
-Cliquez sur "Parcourir Dossier Sortie" et choisissez un dossier où seront sauvegardés la mosaïque finale et les fichiers temporaires.
-
-![image](https://github.com/user-attachments/assets/709e0ca7-1dfa-4d6d-bbc6-181872f0a875)
-
-
-🔭 Configuration ASTAP
-Chemin Exécutable ASTAP
-Cliquez sur "Parcourir & Sauver", puis localisez le fichier astap.exe (ou l’équivalent sur votre système).
-➜ Ce chemin est mémorisé pour les prochaines sessions.
-
-Dossier Données ASTAP (G17/H17)
-Cliquez sur "Parcourir & Sauver Données" et sélectionnez le dossier contenant les bases de données d'étoiles (ex : G17, H17).
-➜ Ce chemin est également mémorisé.
-
-
-🧠 Ces deux chemins sont indispensables pour que la résolution astrométrique fonctionne.
-
-🧩 Paramètres Mosaïque & ASTAP
-Pour une première utilisation, les valeurs par défaut sont un bon point de départ :
-
-Rayon de Recherche : 3.0
-
-Downsample : 2
-
-Sensibilité : 100
-
-Seuil Clustering : 0.5
-
-![image](https://github.com/user-attachments/assets/ee0537f6-1159-4ac1-b757-2dec7a3409f1)
-
-
-🧱 Options d’Empilement (Master Tuiles)
-
-![image](https://github.com/user-attachments/assets/6f2a9e54-30ac-4559-97ef-56979ab4eb3b)
-
-
-⚙️ Options de Performance
-Threads de Traitement :
-Laissez à 0 pour une détection automatique du nombre optimal.
-(Vous pouvez le fixer manuellement si vous savez ce que vous faites.)
-
-![image](https://github.com/user-attachments/assets/9f365918-f136-491e-92e3-dc83b304cea3)
-
-
-🧬 Options d’Assemblage Final
-Méthode d'Assemblage :
-
-Reproject & Coadd → Haute mémoire, meilleure qualité
-
-Incrémental → Moins gourmand en RAM pour grands jeux d'images
-
-![image](https://github.com/user-attachments/assets/f41a7a1b-f811-4d8e-931f-6e7ca4a2f690)
-
-
-▶️ Lancer le Traitement
-Cliquez sur "Lancer la Mosaïque Hiérarchique"
-
-Soyez patient : le traitement dépend du nombre d’images et de la puissance de votre machine.
-
-Vous verrez la progression et les logs en bas de la fenêtre.
-
-✅ Résultat
-À la fin, vous trouverez :
-
-La mosaïque finale (au format .FITS)
-
-Une image PNG d’aperçu
-
-Le fichier .FITS nécessite un étirement d’histogramme via un logiciel astro pour révéler tous les détails.
-
-🎉 Bonne mosaïque !
+<hr>
+<h3>✨ Crédits</h3>
+<p><strong>ZeMosaic</strong> a été forgé par <strong>Tinystork</strong>, seigneur des couteaux à beurre,<br>
+avec l’assistance du <strong>Grand Maître du ciselage de code</strong>, <strong>J.A.R.V.I.S.</strong> 🧠</p>
+<blockquote>
+<p>Conçu à la lueur des pixels et de la caféine ☕<br>
+pour transformer les nuages de photons en art astronomique.</p>
+</blockquote>
