@@ -1,87 +1,98 @@
-🚀 ZeMosaic – Quick Start Guide
-Welcome to ZeMosaic! This guide will help you get started with your first mosaic processing in just a few steps.
-![image](https://github.com/user-attachments/assets/40867a02-6d37-4052-999d-f289b41c4022)
 
-🌐 Language
-Select your preferred language from the dropdown menu in the top-left corner of the application.
+<h1>🪐 ZeMosaic GUI — Hierarchical Mosaic Builder (User Guide)</h1>
+<blockquote>
+<p><strong>Version 3.2.5 — “diaphanum”</strong></p>
+<p>A modular, GPU-accelerated tool for building deep-sky mosaics with automatic WCS solving, clustering, stacking, and coverage-based renormalization.<br>
+Designed by <strong>Tinystork</strong> (Lord of the Butter Knives) with his faithful co-developer <strong>J.A.R.V.I.S.</strong>, Grand Master of Code Chiseling 🧠🔧.</p>
+</blockquote>
+<hr>
+<h2>🚀 Quick Start — Your First Mosaic in 5 Steps</h2>
+<ol>
+<li>
+<p><strong>Select Input &amp; Output folders</strong></p>
+<ul>
+<li>
+<p>Input = folder with your Seestar S50 (or FITS) subframes.</p>
+</li>
+<li>
+<p>Output = where ZeMosaic will save master tiles and final mosaic.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Set ASTAP paths</strong></p>
+<ul>
+<li>
+<p>Point to your ASTAP executable and data directory (G17/H17).</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Adjust Mosaic parameters</strong> (or leave defaults):</p>
+<ul>
+<li>
+<p><em>Search radius = 3°, Downsample = 2, Sensitivity = 100.</em></p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Click 🟦 Open Filter</strong> <em>(optional)</em> to review and cluster frames by sky position.</p>
+</li>
+<li>
+<p><strong>Start Hierarchical Mosaic ▶️</strong></p>
+<ul>
+<li>
+<p>ZeMosaic automatically solves, clusters, stacks, normalizes, and assembles your mosaic.</p>
+</li>
+<li>
+<p>Sit back and enjoy the progress logs!</p>
+</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2>⚙️ Main Window Overview</h2>
+<p><img src="https://chatgpt.com/g/g-p-685e696214fc8191b5c9e96fbfccbddb-zemosaic/c/b4f4ba8f-63d1-47dd-ad9f-706c1486ed9d.png" alt="Main window"></p>
+<p>The main window gathers all necessary parameters for mosaic creation:</p>
+<h3>🗂 Folders</h3>
+<ul>
+<li>
+<p><strong>Input Folder (Raws):</strong> where your FITS files are stored.</p>
+</li>
+<li>
+<p><strong>Output Folder:</strong> results destination (master tiles + final mosaic).</p>
+</li>
+<li>
+<p><strong>Save Final Mosaic as 16-bit:</strong> useful for compatibility with external editors (PixInsight, Photoshop…).</p>
+</li>
+</ul>
+<h3>🔧 ASTAP Configuration</h3>
+<ul>
+<li>
+<p><strong>Executable Path</strong> → points to <code inline="">astap.exe</code>.</p>
+</li>
+<li>
+<p><strong>Data Directory (G17/H17)</strong> → folder containing star catalogs.</p>
+</li>
+</ul>
+<h3>🧮 Mosaic &amp; ASTAP Parameters</h3>
 
-![image](https://github.com/user-attachments/assets/782cb1e2-5355-4a74-b43e-3efff078ba6b)
+Parameter | Meaning
+-- | --
+Search Radius (deg) | Sky area around each frame for plate solving
+Downsample (-z) | 0 = auto, 1 = 2×2, 2 = 4×4 pix binning
+Sensitivity (-sens) | Higher = deeper solve (default 100)
+Panel Clustering Threshold (deg) | Angular tolerance between frames in a group
+Target Stacks | Desired number of stack groups (0 = auto)
+Split by Orientation (deg) | Separate groups by camera rotation (optional)
 
 
-📁 Folders
-Input Folder (Raws)
-Click "Browse..." and select the main folder containing all your raw FITS images. Subfolders are supported.
-
-Output Folder
-Click "Browse Output Folder" and select a folder where the final mosaic and temporary files will be saved.
-
-![image](https://github.com/user-attachments/assets/cbe531ff-7fe5-4422-b07a-172a7de20665)
-
-
-🔭 ASTAP Configuration
-ASTAP Executable Path
-Click "Browse & Save" and locate the astap.exe file (or the ASTAP binary on your system).
-➜ This path will be saved for future sessions.
-
-![image](https://github.com/user-attachments/assets/acbbc717-113a-4ecd-9ef3-3e75514e4961)
-
-
-ASTAP Data Directory (G17/H17)
-Click "Browse & Save Data Dir" and select the folder containing ASTAP’s star databases (e.g., G17, H17).
-➜ This path will also be saved.
-
-🧠 Both paths are mandatory for astrometric solving to work correctly.
-
-
-🧩 Mosaic & ASTAP Parameters
-For a first test, the default settings are usually a good starting point:
-
-Search Radius: 3.0
-
-Downsample: 2
-
-Sensitivity: 100
-
-Clustering Threshold: 0.5
-
-![image](https://github.com/user-attachments/assets/0ac17c49-991c-404d-9a3b-3c9b33c23553)
-
-
-🧱 Stacking Options (Master Tiles)
-![image](https://github.com/user-attachments/assets/53289536-28f8-4d82-837c-3da6eceb0b6d)
-
-⚙️ Performance Options
-Processing Threads:
-Leave at 0 to automatically detect the optimal number of threads.
-(Advanced users can manually enter a number.)
-
-![image](https://github.com/user-attachments/assets/8959c0e8-27cb-4ece-a4f9-8cc9d2e7ec9e)
-
-
-🧬 Final Assembly Options
-Assembly Method:
-
-Reproject & Coadd → High memory, best quality
-
-Incremental → More memory-efficient for large tile sets
-
-![image](https://github.com/user-attachments/assets/2005ecac-e900-4ba5-b099-57f306816cee)
-
-
-▶️ Start Processing
-Click "Start Hierarchical Mosaic"
-
-Be patient: processing time depends on the number of images and your machine’s performance.
-
-Watch the progress and logs in the lower section of the window.
-
-✅ Result
-Once finished, you will find:
-
-The final mosaic (.FITS)
-
-A PNG preview image
-
-The .FITS file will require histogram stretching using astronomy software to reveal its details.
-
-🎉 Happy mosaicking!
+<hr>
+<h3>✨ Credits</h3>
+<p>ZeMosaic was crafted by <strong>Tinystork</strong>, seigneur des couteaux à beurre,<br>
+with the assistance of <strong>J.A.R.V.I.S.</strong>, Grand Maître du ciselage de code.</p>
+<p><em>Forged under pixels and caffeine ☕ — turning photon clouds into astronomical art.</em></p>
+<hr>
+<p>Souhaites-tu que je te fasse aussi une <strong>version française</strong> harmonisée (style manuel utilisateur FR à mettre dans <code inline="">/docs/FR/README_GUI.md</code>), ou tu préfères n’avoir que l’anglais pour le moment ?</p></body></html><!--EndFragment-->
+</body>
+</html>
