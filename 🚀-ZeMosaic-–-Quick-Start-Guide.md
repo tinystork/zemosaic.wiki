@@ -93,6 +93,3 @@ Split by Orientation (deg) | Separate groups by camera rotation (optional)
 with the assistance of <strong>J.A.R.V.I.S.</strong>, Grand Maître du ciselage de code.</p>
 <p><em>Forged under pixels and caffeine ☕ — turning photon clouds into astronomical art.</em></p>
 <hr>
-<p>Souhaites-tu que je te fasse aussi une <strong>version française</strong> harmonisée (style manuel utilisateur FR à mettre dans <code inline="">/docs/FR/README_GUI.md</code>), ou tu préfères n’avoir que l’anglais pour le moment ?</p></body></html><!--EndFragment-->
-</body>
-</html>
