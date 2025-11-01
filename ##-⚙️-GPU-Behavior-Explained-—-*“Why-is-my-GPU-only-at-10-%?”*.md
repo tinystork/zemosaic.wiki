@@ -109,24 +109,4 @@ Always keep your memmap and temporary folders on a **local NVMe SSD**.
                          ▼
                     Final Mosaic
 
-flowchart TB
-  subgraph P1_3[Phase 1–3: Alignment & Stacking]
-    RAW[RAW FITS] --> IO1[Disk I/O]
-    IO1 --> CPU1[CPU (NumPy)\nstacking/align]
-    CPU1 --> OPS[RGB equalize,\ncenter-out norm,\ncropping]
-    CPU1 --> MT[Master Tiles]
-  end
 
-  subgraph P4[Phase 4: Grid & Metadata]
-    CPU4[CPU: grid/WCS]
-  end
-
-  subgraph P5[Phase 5: Final Assembly]
-    IO2[Disk I/O] --> PREP[CPU prep]
-    PREP -->|CuPy| GPU[GPU: Reproject & Coadd]
-    GPU --> BLEND[Blend & Photometric Match]
-    PREP -->|VRAM low| FALLBACK[CPU fallback]
-  end
-
-  MT --> CPU4 --> IO2
-  BLEND --> MOSAIC[Final Mosaic]
