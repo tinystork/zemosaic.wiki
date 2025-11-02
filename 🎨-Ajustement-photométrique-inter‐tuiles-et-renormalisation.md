@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h1 data-start="317" data-end="378">🎨 Ajustement photométrique inter-tuiles et renormalisation</h1>
-<img width="1515" height="560" alt="image" src="https://github.com/user-attachments/assets/25ad6b4c-92d6-470f-bb99-0a3f8b1f196d" />
+<img width="1515" height="460" alt="image" src="https://github.com/user-attachments/assets/25ad6b4c-92d6-470f-bb99-0a3f8b1f196d" />
 
 <p data-start="380" data-end="766">Lorsqu’une mosaïque est composée de nombreuses tuiles, chaque image présente de légères différences de luminosité, de fond de ciel ou de transparence atmosphérique.<br data-start="544" data-end="547">
 Ces écarts provoquent souvent des <strong data-start="581" data-end="602">coutures visibles</strong> une fois les tuiles assemblées.<br data-start="634" data-end="637">
