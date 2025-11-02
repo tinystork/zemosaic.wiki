@@ -96,3 +96,4 @@ le signal déjà empilé est conservé et pondéré avec les nouvelles données 
 > - Pour des milliers d’images, c’est **le seul mode réaliste** sans compromis perceptible.
 
 ---
+
