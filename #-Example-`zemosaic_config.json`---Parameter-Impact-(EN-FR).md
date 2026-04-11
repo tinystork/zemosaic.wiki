@@ -19,8 +19,8 @@ Short version: **Env > JSON > Python defaults**.
 
 ```json
 {
-  "input_dir": "/home/tristan/zemosaic/zemosaic/example/lights",
-  "output_dir": "/media/tristan/X10 Pro/mosaic/test/resume test",
+  "input_dir": "/home/tinystork/zemosaic/zemosaic/example/lights",
+  "output_dir": "/media/tinystork/WDelements/mosaic/test/resume test",
 
   "resume": "auto",
   "cache_retention": "run_end",
